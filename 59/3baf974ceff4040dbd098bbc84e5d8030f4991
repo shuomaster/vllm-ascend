@@ -1,0 +1,21 @@
+tests/ut/model_executor/fusion/test_fused_qknorm_rope.py
+  s_51beaa954ff09f::t_ebc9419951936b 172-173
+tests/ut/patch/worker/test_patch_qwen3vl_qknorm_rope.py
+  s_51beaa954ff09f::t_ebc9419951936b 32,38,42,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "593baf974ceff4040dbd098bbc84e5d8030f4991",
+  "prompts": {},
+  "sessions": {
+    "s_51beaa954ff09f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235d6-4376-7323-9788-5771ca971376",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
