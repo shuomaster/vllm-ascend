@@ -1,0 +1,19 @@
+tests/ut/models/test_fused_qknorm_rope.py
+  s_2d240c60a6bdb8::t_fda4d03cad7dd5 155,163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "5b619516cda59f33c3b4f13cd94788e8dfe44767",
+  "prompts": {},
+  "sessions": {
+    "s_2d240c60a6bdb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2502a-1940-77c3-b9d0-34f9c62d9e1a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
