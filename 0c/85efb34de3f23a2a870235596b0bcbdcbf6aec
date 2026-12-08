@@ -1,0 +1,19 @@
+vllm_ascend/models/qwen3.py
+  s_dbfdf301b6e32e::t_c9ba1cd854252f 26-30,34-61,64,70-74,78-82,237-238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "0c85efb34de3f23a2a870235596b0bcbdcbf6aec",
+  "prompts": {},
+  "sessions": {
+    "s_dbfdf301b6e32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e98-cedc-7c51-9244-9d22384aa1ca",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
