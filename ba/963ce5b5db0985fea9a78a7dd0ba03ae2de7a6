@@ -5,6 +5,7 @@ vllm_ascend/ops/helper/qknorm_rope_fusion.py
 tests/ut/patch/worker/test_patch_qwen3vl_qknorm_rope.py
   s_72349efacbfd25::t_0b965db6aeca6a 8,13-61
   s_51beaa954ff09f::t_5b2ba804054406 62
+  s_dbfdf301b6e32e::t_b75cadc2ebdd1c 71,117-151
 tests/ut/ops/test_qknorm_rope_helper.py
   s_72349efacbfd25::t_1ad58d9085ad3d 76-80,82-90
   s_72349efacbfd25::t_f0267332a654fc 81
@@ -27,6 +28,14 @@ tests/ut/ops/test_qknorm_rope_helper.py
       "agent_id": {
         "tool": "codex",
         "id": "01a230e3-ba0e-70d3-8ad1-df5fd94a890d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    },
+    "s_dbfdf301b6e32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e98-cedc-7c51-9244-9d22384aa1ca",
         "model": "gpt-6.2-sol"
       },
       "human_author": "shuomaster <1967838808@qq.com>"
