@@ -1,0 +1,35 @@
+vllm_ascend/patch/worker/patch_qwen3vl.py
+  s_72349efacbfd25::t_30154a623676da 11,81-86
+vllm_ascend/ops/helper/qknorm_rope_fusion.py
+  s_72349efacbfd25::t_004627580324a9 7,66-69
+tests/ut/patch/worker/test_patch_qwen3vl_qknorm_rope.py
+  s_72349efacbfd25::t_0b965db6aeca6a 8,13-61
+  s_51beaa954ff09f::t_5b2ba804054406 62
+tests/ut/ops/test_qknorm_rope_helper.py
+  s_72349efacbfd25::t_1ad58d9085ad3d 76-80,82-90
+  s_72349efacbfd25::t_f0267332a654fc 81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "ba963ce5b5db0985fea9a78a7dd0ba03ae2de7a6",
+  "prompts": {},
+  "sessions": {
+    "s_51beaa954ff09f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235d6-4376-7323-9788-5771ca971376",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    },
+    "s_72349efacbfd25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230e3-ba0e-70d3-8ad1-df5fd94a890d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}

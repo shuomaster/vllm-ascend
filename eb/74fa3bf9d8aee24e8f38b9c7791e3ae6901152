@@ -1,0 +1,21 @@
+vllm_ascend/models/common/ops/fused_qknorm_rope.py
+  s_dbfdf301b6e32e::t_6666f9d9569cab 53,55,61
+vllm_ascend/models/qwen3.py
+  s_dbfdf301b6e32e::t_6666f9d9569cab 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "eb74fa3bf9d8aee24e8f38b9c7791e3ae6901152",
+  "prompts": {},
+  "sessions": {
+    "s_dbfdf301b6e32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e98-cedc-7c51-9244-9d22384aa1ca",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}

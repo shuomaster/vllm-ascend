@@ -1,0 +1,23 @@
+vllm_ascend/patch/worker/patch_qwen3vl.py
+  s_72349efacbfd25::t_13d9117750b33e 11
+vllm_ascend/model_executor/fusion/fused_qknorm_rope.py
+  s_72349efacbfd25::t_963609abb9e203 1-138
+tests/ut/ops/test_qknorm_rope_helper.py
+  s_72349efacbfd25::t_13d9117750b33e 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "7ba78b66ec94b9d344ef3a7cfe15c0f10944b3ee",
+  "prompts": {},
+  "sessions": {
+    "s_72349efacbfd25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230e3-ba0e-70d3-8ad1-df5fd94a890d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}

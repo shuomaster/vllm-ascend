@@ -1,0 +1,20 @@
+tests/ut/device/test_hardware_profile.py
+  s_51beaa954ff09f::t_b07f3a39482a2d 44
+  s_51beaa954ff09f::t_4643bbf38082c7 152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "6df31c521988b513e339f5a4b719ecc3864c494f",
+  "prompts": {},
+  "sessions": {
+    "s_51beaa954ff09f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235d6-4376-7323-9788-5771ca971376",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}

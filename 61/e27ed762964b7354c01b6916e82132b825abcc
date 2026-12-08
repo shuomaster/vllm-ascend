@@ -1,0 +1,28 @@
+vllm_ascend/models/__init__.py
+  s_2d240c60a6bdb8::t_23ce2ac6b42254 3-4,7-18
+vllm_ascend/models/qwen3_vl.py
+  s_2d240c60a6bdb8::t_01d045d789693e 36,120,191-192
+  s_2d240c60a6bdb8::t_23ce2ac6b42254 1-35,37-119,121-190,193-230
+tests/ut/models/test_fused_qknorm_rope/test_qwen3_qknorm_rope.py
+  s_2d240c60a6bdb8::t_147c2c0ef19004 1-7,9-122
+  s_2d240c60a6bdb8::t_32034f2cadf820 8,123-144
+vllm_ascend/models/qwen3.py
+  s_2d240c60a6bdb8::t_23ce2ac6b42254 1-27,29-115,120-134,136-163,167-179,181-254,256-292
+  s_2d240c60a6bdb8::t_01d045d789693e 28,116-119,135,164-166,180,255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "61e27ed762964b7354c01b6916e82132b825abcc",
+  "prompts": {},
+  "sessions": {
+    "s_2d240c60a6bdb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2502a-1940-77c3-b9d0-34f9c62d9e1a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
