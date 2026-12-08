@@ -1,0 +1,21 @@
+release_notes/fragments/25142.yaml
+  s_dbfdf301b6e32e::t_3a7e6d6f14b000 5-6
+  s_dbfdf301b6e32e::t_860b34819f2722 7
+  s_dbfdf301b6e32e::t_8e7e3f197abbc7 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "41991c1326861c2d131080e11146bdc4f347d36d",
+  "prompts": {},
+  "sessions": {
+    "s_dbfdf301b6e32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e98-cedc-7c51-9244-9d22384aa1ca",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
