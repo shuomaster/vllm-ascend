@@ -1,0 +1,23 @@
+tests/ut/test_platform.py
+  s_88c903b67570ec::t_5c51cb0b14fae3 1564,1585,1593-1600
+docs/source/user_guide/feature_guide/graph_mode.md
+  s_88c903b67570ec::t_5c51cb0b14fae3 32-36
+vllm_ascend/platform.py
+  s_88c903b67570ec::t_5c51cb0b14fae3 1852-1858
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "7faae6b5840ca0cb183cf3bde87d997fcfb41b9e",
+  "prompts": {},
+  "sessions": {
+    "s_88c903b67570ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25979-ecf8-7c21-97ce-eb74ed62e2b2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
