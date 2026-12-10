@@ -1,0 +1,19 @@
+tests/ut/worker/v2/test_engram_state_hooks.py
+  s_1716348c22b139::t_020b13eb04d4da 317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "e778f1dc8b0a9268f5a14f702ab03fdd0b17ebde",
+  "prompts": {},
+  "sessions": {
+    "s_1716348c22b139": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ad7-88d7-7371-b068-5f7709f163ea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
