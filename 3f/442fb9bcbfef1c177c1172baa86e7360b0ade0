@@ -1,0 +1,23 @@
+release_notes/fragments/25342.yaml
+  s_1716348c22b139::t_c833ff280fbc48 1-9
+docs/source/user_guide/feature_guide/graph_mode.md
+  s_1716348c22b139::t_c833ff280fbc48 34
+tests/ut/worker/v2/test_engram_state_hooks.py
+  s_1716348c22b139::t_020b13eb04d4da 317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "3f442fb9bcbfef1c177c1172baa86e7360b0ade0",
+  "prompts": {},
+  "sessions": {
+    "s_1716348c22b139": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ad7-88d7-7371-b068-5f7709f163ea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
