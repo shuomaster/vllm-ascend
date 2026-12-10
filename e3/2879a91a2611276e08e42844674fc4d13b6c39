@@ -1,0 +1,21 @@
+docs/source/user_guide/feature_guide/graph_mode.md
+  s_1716348c22b139::t_b70626be90de08 34
+release_notes/fragments/25308.yaml
+  s_1716348c22b139::t_b70626be90de08 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "e32879a91a2611276e08e42844674fc4d13b6c39",
+  "prompts": {},
+  "sessions": {
+    "s_1716348c22b139": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ad7-88d7-7371-b068-5f7709f163ea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
