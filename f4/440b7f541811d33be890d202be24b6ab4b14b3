@@ -1,0 +1,21 @@
+vllm_ascend/ops/dsa.py
+  s_2e0a27ac56e8d1::t_a0d431429327d8 158
+release_notes/fragments/25751.yaml
+  s_2e0a27ac56e8d1::t_a0d431429327d8 10-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "f4440b7f541811d33be890d202be24b6ab4b14b3",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
