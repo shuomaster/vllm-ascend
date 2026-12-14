@@ -1,0 +1,35 @@
+release_notes/fragments/26010.yaml
+  s_2e0a27ac56e8d1::t_2fdde523788588 5-8
+docs/source/user_guide/configuration/additional_config.md
+  s_2e0a27ac56e8d1::t_2fdde523788588 281
+vllm_ascend/ascend_config.py
+  s_2e0a27ac56e8d1::t_2fdde523788588 166
+recipes/overlays/MiniMaxAI/MiniMax-M3.yaml
+  s_2e0a27ac56e8d1::t_2fdde523788588 127,229,280
+docs/source/tutorials/models/MiniMax-M3.1-Flash.md
+  s_2e0a27ac56e8d1::t_2fdde523788588 2345,2453,2570,2776,2879
+docs/source/tutorials/models/MiniMax-M3.md
+  s_2e0a27ac56e8d1::t_2fdde523788588 295,1005,1757
+recipes/overlays/MiniMaxAI/MiniMax-M3.1-Flash.yaml
+  s_2e0a27ac56e8d1::t_2fdde523788588 542
+vllm_ascend/ops/triton/docs/split_qkv_rmsnorm_rope_vnorm.md
+  s_2e0a27ac56e8d1::t_2fdde523788588 30,74
+vllm_ascend/ops/triton/docs/minimax_qknorm_rope_cache.md
+  s_2e0a27ac56e8d1::t_2fdde523788588 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "074507c2a70d3a9b0b56b0efc74002da4a9876d1",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
