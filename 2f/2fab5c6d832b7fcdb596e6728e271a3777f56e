@@ -1,0 +1,31 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_2e0a27ac56e8d1::t_2fddd00bf8b82d 281
+tests/e2e/pull_request/one_card/compile/test_graphex_qkvnorm_rope_fusion.py
+  s_2e0a27ac56e8d1::t_7c6ed7df22aee5 167
+tests/ut/attention/test_minimax_fa3.py
+  s_2e0a27ac56e8d1::t_8fdff9670e323f 667
+tests/ut/compilation/test_qknorm_rope_fusion_pass.py
+  s_2e0a27ac56e8d1::t_2a7d4d024b9b4a 28,67,81,88,111,126,131-132
+vllm_ascend/compilation/graph_fusion_pass_manager.py
+  s_2e0a27ac56e8d1::t_93d3a708ce9d9e 67,69
+vllm_ascend/compilation/passes/qknorm_rope_fusion_pass.py
+  s_2e0a27ac56e8d1::t_b4895eab7a3248 137,139,148,153,155-156,204
+vllm_ascend/ops/triton/docs/split_qkv_rmsnorm_rope_vnorm.md
+  s_2e0a27ac56e8d1::t_85f0ce5c74c13b 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "2f2fab5c6d832b7fcdb596e6728e271a3777f56e",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
