@@ -1,0 +1,35 @@
+.github/workflows/scripts/estimated_times.yaml
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 47
+tests/e2e/pull_request/one_card/compile/test_graphex_qkvnorm_rope_fusion.py
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 167
+vllm_ascend/ops/triton/docs/split_qkv_rmsnorm_rope_vnorm.md
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 75
+tests/ut/compilation/test_qknorm_rope_fusion_pass.py
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 28,38-41,71,84-85,87,94,117,120-122,135,140-151
+tests/ut/attention/test_minimax_fa3.py
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 667
+docs/source/user_guide/configuration/additional_config.md
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 281
+tests/e2e/pull_request/one_card/compile/test_graphex_qknorm_rope_fusion.py
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 1-228
+vllm_ascend/compilation/graph_fusion_pass_manager.py
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 67,69
+vllm_ascend/compilation/passes/qknorm_rope_fusion_pass.py
+  s_2e0a27ac56e8d1::t_608725c4dcf2dd 36-191,293,295,304,307,310,312-319,321-340,344-346,390
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "b6159d0a3ecfb53c40054869a7a68d407245b0be",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
