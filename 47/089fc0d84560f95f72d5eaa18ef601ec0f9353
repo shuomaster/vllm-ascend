@@ -1,5 +1,6 @@
 vllm_ascend/models/deepseek_v41/model.py
   s_2e0a27ac56e8d1::t_7139ddb038a4ca 136,2500,2508-2511
+  s_2e0a27ac56e8d1::t_82d7873860dddc 2501-2507
 tests/ut/models/test_deepseek_v41_decoder_replay.py
   s_2e0a27ac56e8d1::t_7139ddb038a4ca 237,280-284,292-324,345
 ---
