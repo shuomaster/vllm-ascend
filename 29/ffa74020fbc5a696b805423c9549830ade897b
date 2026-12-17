@@ -1,0 +1,19 @@
+tests/ut/models/test_deepseek_v41_decoder_replay.py
+  s_2e0a27ac56e8d1::t_b6a67e56611c11 296,354-357,359-360,362-363,365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "29ffa74020fbc5a696b805423c9549830ade897b",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
