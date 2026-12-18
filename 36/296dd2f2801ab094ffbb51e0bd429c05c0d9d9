@@ -1,0 +1,23 @@
+vllm_ascend/models/deepseek_v41/decoder_replay_layers.py
+  s_2e0a27ac56e8d1::t_8b2b0a5b89ff2e 124,126-127
+vllm_ascend/models/deepseek_v41/model.py
+  s_2e0a27ac56e8d1::t_8b2b0a5b89ff2e 137,2514
+tests/ut/models/test_deepseek_v41_decoder_replay_op.py
+  s_2e0a27ac56e8d1::t_8b2b0a5b89ff2e 13,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "36296dd2f2801ab094ffbb51e0bd429c05c0d9d9",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
