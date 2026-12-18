@@ -1,0 +1,21 @@
+vllm_ascend/models/deepseek_v41/model.py
+  s_2e0a27ac56e8d1::t_886f6f29734c6f 1123
+tests/ut/distributed/ascend_store/test_shared_source_hooks.py
+  s_2e0a27ac56e8d1::t_886f6f29734c6f 153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "4fde0796a4edaa7a8215bf641fb015a02a378ea7",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
