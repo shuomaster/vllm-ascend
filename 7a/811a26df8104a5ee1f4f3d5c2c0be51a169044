@@ -1,0 +1,21 @@
+release_notes/fragments/25751.yaml
+  s_2e0a27ac56e8d1::t_1dca4c68c1f654 5
+vllm_ascend/platform.py
+  s_2e0a27ac56e8d1::t_1dca4c68c1f654 94,97-98,108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "7a811a26df8104a5ee1f4f3d5c2c0be51a169044",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}

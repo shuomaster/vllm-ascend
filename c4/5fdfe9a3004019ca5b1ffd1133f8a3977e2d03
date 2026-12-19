@@ -1,0 +1,21 @@
+vllm_ascend/models/deepseek_v41/model.py
+  s_2e0a27ac56e8d1::t_88e1f4e327b59d 85-86,1117,1119,1124
+tests/ut/models/test_deepseek_v41_wo_b_mmrs.py
+  s_2e0a27ac56e8d1::t_88e1f4e327b59d 150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "c45fdfe9a3004019ca5b1ffd1133f8a3977e2d03",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
