@@ -2,6 +2,9 @@ release_notes/fragments/25751.yaml
   s_2e0a27ac56e8d1::t_1dca4c68c1f654 5
 vllm_ascend/platform.py
   s_2e0a27ac56e8d1::t_1dca4c68c1f654 94,97-98,108
+  s_2e0a27ac56e8d1::t_8e4dcb47e17724 109-111
+docs/source/user_guide/feature_guide/graph_mode.md
+  s_2e0a27ac56e8d1::t_8e4dcb47e17724 34
 ---
 {
   "schema_version": "authorship/3.0.0",
