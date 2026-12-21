@@ -1,0 +1,21 @@
+tests/e2e/pull_request/four_card/model_runner_v2/test_spec_decode_data_parallel.py
+  s_2e0a27ac56e8d1::t_fa8415600eb60c 58-59
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/ascend_store_connector.py
+  s_2e0a27ac56e8d1::t_fa8415600eb60c 723-728
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "cd499cfe0e7e2d2f1e9c51f88d11279426f12bb0",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
