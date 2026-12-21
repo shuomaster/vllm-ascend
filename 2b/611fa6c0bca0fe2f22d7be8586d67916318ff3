@@ -1,0 +1,27 @@
+vllm_ascend/models/deepseek_v4/model.py
+  s_2e0a27ac56e8d1::t_af5f34d23d0fd8 45,818
+vllm_ascend/ops/dsa.py
+  s_2e0a27ac56e8d1::t_af5f34d23d0fd8 33,170-173,217-233
+vllm_ascend/models/deepseek_v4/dspark.py
+  s_2e0a27ac56e8d1::t_af5f34d23d0fd8 19,419
+vllm_ascend/platform.py
+  s_2e0a27ac56e8d1::t_af5f34d23d0fd8 1871
+vllm_ascend/models/deepseek_v4/mtp.py
+  s_2e0a27ac56e8d1::t_af5f34d23d0fd8 11,237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "2b611fa6c0bca0fe2f22d7be8586d67916318ff3",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}

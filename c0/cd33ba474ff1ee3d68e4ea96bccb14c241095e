@@ -1,0 +1,19 @@
+tests/ut/models/test_engram_shared_pool.py
+  s_2e0a27ac56e8d1::t_a691f68f9de5ee 583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "c0cd33ba474ff1ee3d68e4ea96bccb14c241095e",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
