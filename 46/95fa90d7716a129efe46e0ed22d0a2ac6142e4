@@ -1,0 +1,19 @@
+tests/e2e/pull_request/four_card/model_runner_v2/test_spec_decode_data_parallel.py
+  s_2e0a27ac56e8d1::t_285313ffb5ca5d 131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "4695fa90d7716a129efe46e0ed22d0a2ac6142e4",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
