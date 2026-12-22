@@ -1,0 +1,29 @@
+tests/ut/distributed/ascend_store/test_pool_scheduler.py
+  s_2e0a27ac56e8d1::t_13ae8efd63d0e0 57-60,2318-2319,2334-2335,2337,2342,2345-2346
+  s_2e0a27ac56e8d1::t_863cfeead9125e 35,2316-2317,2320-2333,2336,2338-2341,2343-2344
+  s_2e0a27ac56e8d1::t_5d18868e6fe5d9 2347
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/in_flight_save_blocks.py
+  s_2e0a27ac56e8d1::t_863cfeead9125e 2,76-86
+  s_2e0a27ac56e8d1::t_3469f938de643f 87
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_2e0a27ac56e8d1::t_863cfeead9125e 876-878,973-974
+  s_2e0a27ac56e8d1::t_6e9e377711a4ba 975
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/ascend_store_connector.py
+  s_2e0a27ac56e8d1::t_863cfeead9125e 725-727
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "30768f6f1aed0a843d4bd60975224fea3407cd4d",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
