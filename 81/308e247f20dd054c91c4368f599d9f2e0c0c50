@@ -1,0 +1,23 @@
+tests/ut/worker/test_device_metadata.py
+  s_2e0a27ac56e8d1::t_c4abd298ef641a 439-457
+vllm_ascend/worker/device_metadata.py
+  s_2e0a27ac56e8d1::t_d9d2922c0354d9 264-265,269-273
+vllm_ascend/worker/v2/aclgraph_utils.py
+  s_2e0a27ac56e8d1::t_857049cdbceaca 84,87-89,126-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "81308e247f20dd054c91c4368f599d9f2e0c0c50",
+  "prompts": {},
+  "sessions": {
+    "s_2e0a27ac56e8d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c066-7471-8ba9-743b7aecfc9e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
