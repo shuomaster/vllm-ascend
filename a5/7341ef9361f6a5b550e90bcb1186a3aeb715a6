@@ -1,0 +1,32 @@
+vllm_ascend/core/dyntra_lb_scheduler.py
+  s_f343ecedfc6a90::t_a9bc13f68e2d1f 635-637
+vllm_ascend/distributed/kv_transfer/pd_pool/connector.py
+  s_f343ecedfc6a90::t_a9bc13f68e2d1f 146-148
+tests/ut/distributed/ascend_store/test_pd_pool.py
+  s_f343ecedfc6a90::t_a9bc13f68e2d1f 149,153,164
+vllm_ascend/patch/platform/patch_balance_schedule.py
+  s_f343ecedfc6a90::t_a9bc13f68e2d1f 344-345
+  s_f343ecedfc6a90::t_53331e92f72470 343
+tests/ut/core/test_dyntra_lb_scheduler.py
+  s_f343ecedfc6a90::t_a9bc13f68e2d1f 4,348-349,392-396,399-406
+tests/ut/patch/platform/test_patch_balance_schedule.py
+  s_f343ecedfc6a90::t_a9bc13f68e2d1f 1069-1092
+release_notes/fragments/27605.yaml
+  s_f343ecedfc6a90::t_a9bc13f68e2d1f 5-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "a57341ef9361f6a5b550e90bcb1186a3aeb715a6",
+  "prompts": {},
+  "sessions": {
+    "s_f343ecedfc6a90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5fe-c6c0-74c3-b443-e7891e5d10f0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
