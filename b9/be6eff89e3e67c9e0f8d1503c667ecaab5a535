@@ -1,0 +1,19 @@
+vllm_ascend/worker/v2/aclgraph_utils.py
+  s_f09ce0a61e5407::t_bb364e572a56fa 126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "b9be6eff89e3e67c9e0f8d1503c667ecaab5a535",
+  "prompts": {},
+  "sessions": {
+    "s_f09ce0a61e5407": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2baa4-2d9c-7aa0-b52f-f5741c3a2c72",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
