@@ -1,0 +1,23 @@
+vllm_ascend/models/deepseek_v41/engram/model_state.py
+  s_f1229c46308626::t_86b6167f2209a1 25,27,342-347,349-356,365
+tests/ut/worker/v2/test_deepseek_v41_engram_state.py
+  s_f1229c46308626::t_86b6167f2209a1 11,13,71-72,83-87,140-172
+  s_f1229c46308626::t_c1eb9601c63b26 175-191
+  s_f1229c46308626::t_172b31db5aebe0 173-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "62641158c484798ef8beb7e6b1e1ce199195216a",
+  "prompts": {},
+  "sessions": {
+    "s_f1229c46308626": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba91-227d-7571-885a-1dffabe79a27",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
