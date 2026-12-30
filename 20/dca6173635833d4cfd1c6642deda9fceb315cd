@@ -1,0 +1,519 @@
+.github/workflows/scripts/pr_ci_prepare.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 21-23,60-65,118,205,374,388,394-406,515,518,538-539,551-562,581,584-586,606-611,613-614,618-620,623-631
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/push_scheduler.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 8,15,17-18,21,32-34,68,91-203,220,231,239-259,278,308-314,319
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/HY4-Flash.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 656-673
+docs/source/user_guide/feature_guide/expert_parallelism_load_balancer.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 14,16-84,88-89,121,124,134,138,171,245-251,431-471,530-532
+vllm_ascend/quantization/methods/w8a8/fp8_block.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 477-478,504-507,509-510,574-576
+mypy.ini
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 74-76
+release_notes/fragments/27489.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-4
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Qwen3.5-397B-A17B.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1973-1995
+vllm_ascend/hisparse/binding.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 8,184,223,225-263,275-276,279,286-292,303-304,307,311,314-322,389-390,403,405-407
+docs/source/user_guide/feature_guide/speculative_decoding.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1011-1049,1069
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/layerwise_cache_layout.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 9,23-24,32,51-52,164,173-176,265-300
+vllm_ascend/ops/triton/spec_decode/tree/mega_tree.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-178
+vllm_ascend/core/kv_cache_interface.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 5,22,439-455
+vllm_ascend/ops/triton/spec_decode/tree/tree_conv.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-314
+tests/ut/ops/test_gdn_checkpoint_dispatch.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 11,199-201,205,207,209-210,214-215,217-225
+release_notes/fragments/24877.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-9
+Dockerfile.a5
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 146,156
+tests/deepseek_v41_utils.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 10-13,15-17,20,22,27,35,38-45,50-58,60-70,73-81,83,302,304,306-312,315-325,327-328,332-338,348-359,365
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/MiniMax-M3.1-Flash.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2537-2612
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_apply_grammar_bitmask_triton.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 23-27,121-155
+  s_2a7c2c1c0b2785::t_77a4e46842d220 156
+tests/ut/quantization/methods/wna16/test_w8a16_fp8.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-242
+tests/ut/worker/test_glm5next_pooled_cache.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 336,385-387,481,495
+vllm_ascend/models/qwen4_exp/model.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 57,315
+vllm_ascend/worker/v2/model_states/mamba_hybrid.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 562-569,665-669
+tests/ut/models/qwen4_exp/test_modelslim_moe.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-98
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/metadata.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 192,218-219,273,300-301
+tests/ut/model_executor/test_routed_experts_capture.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 44-53
+vllm_ascend/worker/v2/attn_utils.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 71,271-272,440-441,1141
+tests/ut/distributed/ascend_store/test_memcache_pcp_dcp_cpu.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 102-105
+tests/ut/quantization/methods/wna16/test_w4a16_mxfp4.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1,5,9-125,161-167,189
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 628-629,648,663,803
+tests/ut/worker/v2/test_megatree.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-451
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_push_scheduler.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 39-41,86,157-308
+tests/ut/attention/test_sfa_cp.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1904,1918,1927-1936,1940-1942
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/deepseek_v41_qli_candidate.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 272-291
+tests/ut/distributed/kv_transfer/kv_p2p/test_hisparse_pd.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 3,13-26,29-34,58-60,90-92,145-147,162-166,186-199,201,207-214,217-218,222-223,236,341-342,346,424-429,741-750,755-823,827-831,845,894,1399-1428
+vllm_ascend/feature_validation.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 243,250
+vllm_ascend/ops/triton/qwen4_exp/mxfp4.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2,7,21,108,110-112
+tests/ut/quantization/methods/w8a8/test_fp8_block.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 30-31,49,376,413-486,501-502
+docs/source/developer_guide/contribution/ci.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 7,11-15,17,27,37,110
+vllm_ascend/attention/tree_attention/fa3_tree.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-179
+vllm_ascend/ops/gdn_tree_triton.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-152
+vllm_ascend/models/qwen4_exp/mxfp4.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-31
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/metadata.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 197-205
+.github/CODEOWNERS
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 4-12,14-15,17,19,21,25-28,31,40,43-51,55,75,164,178-179,227,234,335,384
+tests/ut/quantization/methods/wna16/test_w4a16.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 276
+recipes/overlays/Qwen/Qwen3.6-35B-A3B.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 4,8,11,13,17,23,27,31,35,39,43,47,52,61,65,71-72,78-83,108,112-116,118,126,162-178,1012-1091,1127,1135-1176
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/Design_Documents/context_parallel.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 489-512
+docs/source/tutorials/features/pd_disaggregation_mooncake_single_node.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 134-137,139,141-143,145-147,173-176,200-203,245-268
+vllm_ascend/hisparse/config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-101
+vllm_ascend/attention/tree_attention/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/lora.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 273-293,299,301-302,304-385,388-390,392-393
+vllm_ascend/quantization/methods/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 78-85,98,132-133,137
+docs/source/user_guide/configuration/runtime_config.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 22,70
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/DeepSeek-V4.1-Flash.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 3109-3178
+tests/ut/models/test_deepseek_v41_dspark.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 21-22,98-107,109-110,112,115-119
+vllm_ascend/worker/v2/spec_decode/tree_utils/commit.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-101
+vllm_ascend/platform.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 36,41-45,87-89,347-358,362-364,529,568-571,695,698,1494-1504,1943
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/cache_planner.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 24,31,113,117,124-128,138-180,187,190-192,207,217-249,261-284,286-289,291,296-298,304,317,319-330,333-348,365,387
+vllm_ascend/core/kv_cache_config_builder.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 13,125,129,259-265,294,298,303,444-445
+tests/ut/models/test_qwen4_exp_cache_config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1987-2051
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/hisparse.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 552-733
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/layerwise_keys.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 70-82
+tests/e2e/pull_request/one_card/test_w8a16_fp8_moe_a5.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-165
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/dependency_version_management.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 75-78,80-82,303-316
+tests/ut/worker/test_attn_utils_v2.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1019-1057,3403-3407,3413-3421
+.github/workflows/scripts/tests/test_ci_gate_status.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 509-514,516
+vllm_ascend/worker/v2/spec_decode/tree/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1
+.github/workflows/scripts/tests/test_command_router.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 303,312,321-325,330
+vllm_ascend/quantization/quant_type.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 39
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/shared_engram_rdma.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 278-320
+tests/ut/models/test_glm54_parallel.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-288
+vllm_ascend/worker/v2/model_states/qwen3_5.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-9
+tests/ut/worker/v2/test_deepseek_v41_engram_state.py
+  s_2a7c2c1c0b2785::t_9fb22f53665672 69
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 108-109,117-132,135-137
+vllm_ascend/models/deepseek_v41/indexer.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 15,19-20,125-130,132,138-141
+.github/workflows/pr_run_command.yml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 20-22,111,125,131
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_push_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 137-139,147-148,151,153,177-187
+vllm_ascend/attention/utils.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 515-516
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/utils.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 216-219
+.github/workflows/scripts/tests/test_pr_rerun_select.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 43-63
+vllm_ascend/models/deepseek_v41/cache_config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 5,16-20,24,26,30,107,118,127,201-211,213-214,225-227,229-234,242,244,252-254,258,263,265,270-271,274-275,279-284,288,291,294-296,299,301-302,311,315-326,332-337,339-343,346-354,356-357,359,367,373-375,381,384,386,389-394,397,399-402,404-406,408-409,413-414,421,426,428,432-433,443-448,451,453,464
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/sequence_parallelism.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 340-353
+release_notes/fragments/28254.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-10
+tests/ut/models/test_deepseek_v41_cache.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 31-36,56,58-61,68-69,74,80,91-102,104-106,108-109,113,118,123,203,224-226,231,296-297,301-302,309-311,316-326,335-341,344,346,348,353,357,364-367,373-378,390,396-398,419-420,422-428,430-431,436-438,451,453-455,458,461-465,469,471,483,487-490,497-498,506-511,513,534,584-588,595,597,606-608,610,632-634,640,656-659,661,663-665,669-689,698,705,707,753-754,761,764,771,785,788-789,794,809-810,818-819,856,903-906,967,971,1088-1089,1122,1140,1146,1162-1163,1165-1166,1180,1197-1198,1253,1282,1319,1324-1326,1477,1519,1659-1664,1667-1668,1734-1742,1744,1788,1790,1798-1805,1862-1863,1865-1866,1874-1881,1926,2006-2007,2019-2024,2039,2152,2168-2170,2176
+vllm_ascend/hisparse/layout.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 10,16,36,39,46-50,65-67,69,72-74,84,150-251,270,384,469-474
+vllm_ascend/models/deepseek_v41/model.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 75,86,88-90,837-848,851-854,915,924,1099-1106,1108
+tests/ut/models/test_glm54_cache_config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 17,39,75,87,115-116,126-127,134-135,149-156,162,165,167-171,173-175,181-186,199,201-211,215,396,398,444-445,453-458,736-746,756,758,766,772-773,779-780,783-786,788,800-818,820-832,834-839,848-860
+docs/source/user_guide/feature_guide/kv_cache_pool_ascend_store.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 215,732,751,1804,1806,1809
+tests/ut/examples/disaggregated_prefill_v1/test_decoder_append_prefill_proxy.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 11,1166-1190
+vllm_ascend/ops/gdn_checkpoint.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 47-60,80,232-250,268-269
+tests/ut/distributed/kv_transfer/kv_p2p/sfa_pd_rd2h/test_dspark_resident_kv.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 19,576-577
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/kv_transfer.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 5,43,200-202,204-208,216-223,238,503-508,1108-1114,1174,1180-1181,1185-1200,1202-1205
+.github/workflows/configs/estimated_times.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 53
+vllm_ascend/distributed/eplb/eplb_state.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 38,137-141
+vllm_ascend/attention/indexer.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2036-2047,2049,2051-2052,2054,2060-2066,2069-2070
+docs/source/user_guide/support_matrix/supported_models.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 33,110,114,138
+vllm_ascend/utils.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1656-1658
+vllm_ascend/quantization/methods/wna16/w4a16.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 25,27,107,174-176,245-246
+.github/workflows/scripts/tests/test_pr_ci_workflow.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-136
+tests/ut/models/test_glm54_hisparse.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 3,27,369-373,427-428,436-440,458-459,463,465-470
+examples/disaggregated_prefill_v1/load_balance_proxy_server_example.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 284-286,564-572
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/ci.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 445-449,454-460,463-466,550-669
+vllm_ascend/quantization/methods/wna16/base.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-145
+vllm_ascend/ops/triton/apply_grammar_bitmask.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 19-23,25,27-28,30,35-36,38,54-56,60,67-75,92-94,99-205,215,223,226-227,230-233,241-242
+docs/source/user_guide/configuration/ms_service_metric.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 5,58,121,202,242
+vllm_ascend/ops/triton/docs/qwen4_exp_qsa_dispatch.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 82-91,97
+tests/ut/worker/test_layerwise_kv_allocation.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 15,62-63
+docs/source/locale/zh_CN/LC_MESSAGES/getting_started/quick_start/online/qwen3-0.6b-310p.inc.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 45-62
+recipes/overlays/deepseek-ai/DeepSeek-V4.1-Flash.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 373-376,1515,1886-1888
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_base_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 688-690,695,697,726,732-733
+tests/ut/worker/test_model_runner_v2.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 21-22,48,1492,1561-1565,1680-1684,1986-2048
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/mooncake_backend.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 32-35,369
+.github/workflows/bot_ci_gate_status.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 33,64-65,67-74,286
+vllm_ascend/quantization/methods/wna16/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 20,22,27,29-30
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/planes/gva.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 9,14,27-28,223,232-239,255-278,282-331,588-687
+vllm_ascend/models/glm54/cache_config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 4,10,25-34,39-48,65-70,112-114,116,143-144,147-148
+tests/ut/distributed/kv_transfer/kv_p2p/test_v2_dispatch_cpu.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 205-230
+vllm_ascend/attention/context_parallel/sfa_cp.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 94-98,603-609,615-616,819-820,822,837,848,968-969,971-973,1017,1019-1021,1094-1096
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 320-327
+vllm_ascend/core/single_type_kv_cache_manager.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 3,5,12-31
+release_notes/fragments/27002.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-8
+.github/workflows/_selected_tests.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 382-391,420-422
+.github/workflows/scripts/tests/test_pr_ci_prepare.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 60,132-147,211,226-228,231,234,236,241-242,247,251,254-258,260-262,264-269,271-281,284-288,290-297,299,301-307,309-333
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/index.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 84,89,91
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Qwen3.6-35B-A3B.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 55-56,277-279,1219-1220,1223-1226,1755,1769-1802,1804-1806
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/configuration/runtime_config.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 420-438,440-443
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_qwen4_exp_qsa.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 5,37,817,825-829,841,843-844,848
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/kv_transfer.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 342,349
+docs/source/developer_guide/performance_and_debug/kv_cache_pool_troubleshooting.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 443
+vllm_ascend/worker/v2/model_states/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 120,125-129
+vllm_ascend/worker/v2/spec_decode/tree_utils/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1
+tests/ut/models/test_glm54_model.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 4-5,12,22,112,119,123,131,142-221,234-238,243,249-262,305,363-365,378,477-479,508-510,565,573-575,592-596,599,612-618,621,643-644,647-654,851
+vllm_ascend/models/glm54/loop.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 19,112,173,175,193-195,197-198
+tests/ut/worker/v2/test_engram_state_hooks.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 347-446
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/pool_scheduler.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 127-134,293-298,344-350
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/configuration/unified_output_directory.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 317-329
+vllm_ascend/worker/v2/input_batch.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 62-63,103-105,169-171,178-179
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/configuration/ms_service_metric.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-648
+docs/source/community/slash-commands.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 293-306
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 51,184-185,221-226,344-345,1555-1558,1563,1565,1774-1778
+tests/ut/quantization/methods/w8a8/test_w8a8_mxfp8.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 852-862,960
+vllm_ascend/models/qwen4_exp/cache_config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 69,141,518,532-534
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/push_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 83,194-195,452-456,520-521,555-556,776,778-785,806,811-822,834-850,1453-1456
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_pull_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 35,162-163
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/context_parallel.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 567-633
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/GLM5.2.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2503-2648
+tests/ut/distributed/ascend_store/test_segmented_cache_transfer.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 132-134,136-141
+tests/ut/patch/worker/test_patch_bind_kv_cache.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 7-8,10,92-97
+tests/ut/spec_decode/test_dspark_pcp_dcp_config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 133
+vllm_ascend/models/deepseek_v41/engram/model_state.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 349
+tests/ut/distributed/ascend_store/test_pool_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1300-1306,1308,1325,1343-1347,1361-1363,1366,2278,2290-2293
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Mistral-Large-4.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-533
+docs/source/tutorials/models/DeepSeek-V4.1-Flash.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 56,61,64,96,134-135,180-237,294,296,455-474,479-482,484-488,490,492-493,495-498,500-501,503-504,506-1125,1204-1206,1211,1251-1252,1819-1820,1830,1891,1921,1929,1942,1948,1950-1951,1983,2008,2016,2018,2058,2075-2076,2089,2096,2098,2100,2123-2135,2156,2158-2160,2178-2192,2204,2206,2208-2211,2213-2225,2241-2409,2411-2520,2522-2813,2815-2818,3371-3373,3531,3559,3628,3699,3730-3731,3869-3875,3877-3882,3887-3888,3891,3894,3899-3901,3906,3910-3917,3933,3935,3943,3948-3974,4109-4112,4116-4119,4283-4298
+vllm_ascend/attention/tree_attention/common_tree.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-149
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 277,288-293
+vllm_ascend/attention/backend_selector.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 12,196-229
+vllm_ascend/models/deepseek_v41/compressor.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 10-11,13-14,42,46-54,56
+vllm_ascend/model_executor/warmup/kernel_warmup.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 217,221
+tests/ut/models/test_deepseek_v41_int8_long_kv_cache.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 12-17,19,24,31-32,35-42,49-56,58-59,62-63,65,68-69,85,87-88,90-91,95,115,120,123-124,127,134,136,153-155,212,252
+vllm_ascend/models/glm54/cache_reuse.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-22
+tests/ut/distributed/eplb/test_state.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 14,17,833-878
+vllm_ascend/attention/flash_attention_v3.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 242,267-282
+vllm_ascend/core/tree_scheduler.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-79
+tests/ut/distributed/ascend_store/test_layerwise_cache_layout.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 21-24,32,36,71,87-90,230-263,385-411
+vllm_ascend/ascend_config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 35,982,2429,2483,2503-2505
+tests/ut/distributed/ascend_store/test_push_checkpoint_storage.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-135
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/configuration/additional_config.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 547-548,553-555,1706-1899
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 54,650-653,1577-1636
+vllm_ascend/worker/v2/spec_decode/tree_utils/tree.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-152
+tests/ut/distributed/kv_transfer/test_ascend_multi_connector.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 335-361
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Kimi-K3.1-Pro.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2365-2387
+tests/ut/attention/test_dsa_v41_cp.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 25-30,37,469,484-492,494-495,500-501,724,732,751-753
+vllm_ascend/models/qwen4_exp/modelslim_moe.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-117
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_dsv41_flashmla_decode_metadata.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 8,10-12,135-137,141,149-156
+.github/workflows/pr_test.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 22,27-29,32,36-38,43,47-48,50-55,66,73-75,130-131,140,228,251,368-370,473,479,638-639,710,716,738,748-750,754-756,772,778-779,799,829-830,834-852,856-871,873-880,882-891,899,925,933-936,939-941,952,955-958,960-966,970-971,1018-1019,1021,1024
+vllm_ascend/models/deepseek_v41/dspark.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 89
+vllm_ascend/models/glm54/config.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 8,257-266,297,299-300,302-304,318-325
+release_notes/fragments/19817.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-5
+vllm_ascend/attention/dsa_v41.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 32-37,55,1051-1060,1096-1097,1099,1110-1111,1121-1129,1333,2306-2312,2315,2317-2323,2334-2336,2338-2339
+vllm_ascend/distributed/kv_transfer/kv_p2p/hisparse_pd.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 19,21-28,33,58,287-298,457-466,541-565,973,994,996,1001-1005,1067-1068,1285-1297,1328,1334-1337
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/performance_and_debug/kv_cache_pool_troubleshooting.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1733-1839
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/pool_worker.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 4,6,9,68,82-85,111,146,167-171,201-206,248,259,274,291-299,403,527-529,628-658,693-707,750-752,907-911,914-921,923,1027-1030,1298,1306,1308,1327,1341,1347,1363-1365,1414-1434,1444,1448-1450,1468-1469,1779-1838,1875,1891-1896
+docs/source/user_guide/feature_guide/hisparse.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 3,78,209-227,518
+recipes/overlays/moonshotai/Kimi-K3.1-Pro.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 32,38,64,321,871,1021-1023,1074-1075,1115,1188,1190,1286-1287
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Qwen3.8-Flash-Next.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2110-2141
+tests/ut/ops/test_allgather_eplb.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 4,10,266-279
+docs/source/locale/zh_CN/LC_MESSAGES/community/slash-commands.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1201-1248
+docs/source/developer_guide/contribution/pull_requests.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 113,129
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/testing.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 413-425
+tests/ut/worker/test_model_runner_v2_finegrained_tp.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 48
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Kimi-K3.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1493-1523
+Dockerfile.a5.openEuler
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 143,153
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/kv_cache_pool_ascend_store.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2883-2927,2930-2931,2933-2935,2939-2941,2946-2949,2951-3019,3022-3033,3037,3039-3042,3045-3048,3050-3058
+docs/source/tutorials/features/pd_disaggregation_mooncake_multi_node.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 350-361,384-386,388,390-391,393-396,398,444-445,496,500,503,508,586-594,597-598,634-640,679-685,724-730,769-775,781-782,818-821,860-863,902-905,944-947,1221-1230
+docs/source/developer_guide/contribution/dependency_version_management.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 21,25
+tests/ut/core/test_kv_cache_config_builder.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 55-59,66,781-856
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/pipeline_parallel.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 910-924
+vllm_ascend/quantization/methods/w8a8/w8a8_mxfp8.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 38,573-578,585-588
+vllm_ascend/models/qwen4_exp/mtp.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 35,165
+vllm_ascend/worker/v2/model_runner.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 44,154,216-220,307-308,312,314,419-427,517-521,524,637,1395-1405,1420-1426
+vllm_ascend/worker/v2/spec_decode/tree/head.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-76
+.github/workflows/pr_cancel_command.yml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 18-22,25-27,31-40,45,49,52-56,128
+vllm_ascend/worker/v2/spec_decode/tree_utils/verify_state.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-88
+vllm_ascend/attention/sfa_v1.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2,2016-2020,2022-2025,2247,2250-2260
+vllm_ascend/attention/gdn.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 56-60,573-577,755-756,823-824,833-834,872-887,1155-1169,1300-1302
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_push_sending.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2353-2432
+vllm_ascend/attention/context_parallel/dsa_v41_cp.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 385
+examples/disaggregated_prefill_v1/decoder_append_prefill_proxy_server.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 74-76,364-372
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/expert_parallelism_load_balancer.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 809-1085
+tests/e2e/pull_request/one_card/test_dsv41_adaptive_graph.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 14,41-49
+tests/ut/models/test_deepseek_v41_pp_cache.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 16,25-26,305-306,308-309,320-321,329,331
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/ucm_deployment.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 21-22,24-25,28-34,36-40,43-45,47-49,51-52,55-57,59-60,63-65,67-68,70-71,73-74,77-79,81-82,85-88,90-92,95-98,100-101,103-104,106-107,110-114,116-118,121-123,125-126,129-133,135-139,142-143,145-146,149-152,154-155,157-158,160-161,164-166,168-170,173-174,176-177,179-180,183-186,188-191,193-194,197-198,200,203-205,207-208,211-214,216-219,222-223,225-226,229-233,236-238,241-243,245-246,249-253,255-258,260-261,264-267,269-271,274-277,279-281,284-285,287-288,291-292,294-295,298-300,302-303,305-306,309-310,312,315-316,318-319,322-323,325-326,328-329,332-334,337-338,340-344,347-349,351-355,358-363,365-370
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/memcache_backend.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 29,396
+vllm_ascend/worker/v2/spec_decode/tree/rejection_sampler.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-127
+docs/source/tutorials/models/DeepSeek-V4-Pro.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2635-2648
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/DeepSeek-V4-Pro.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1765-1775
+vllm_ascend/ops/triton/spec_decode/tree/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1
+vllm_ascend/models/qwen3_dflash2.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 453-455,459,468
+docs/source/locale/zh_CN/LC_MESSAGES/getting_started/quick_start/ascend_image/atlas-950dt.inc.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 50-64
+vllm_ascend/models/glm54/model.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 15,177-180
+docs/source/user_guide/configuration/additional_config.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 609-633
+release_notes/fragments/23324.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-4
+tests/ut/attention/test_dsa_v41_dcp_prefill.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 10-15,18-20,30-37,39-40,46
+vllm_ascend/ops/triton/docs/apply_grammar_bitmask.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 13-14,34,37,40,47-48,57,63-66,69,73,79,100-101,113-114,127,130-135,151
+.github/workflows/scripts/pr_rerun_select.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 25-26,41,92-94
+docs/source/user_guide/feature_guide/context_parallel.md
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 3-4,112,184,191,203
+.github/workflows/post_fork_coverage_comment.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 62-68
+.github/workflows/configs/test_config.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 72,183-185,236-240,286-289
+tests/ut/examples/disaggregated_prefill_v1/test_load_balance_proxy_scheduler.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2,46-50,82,84-136
+vllm_ascend/quantization/methods/wna16/w8a16_fp8.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-205
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/pull_requests.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 445-446,448-507
+docs/source/locale/zh_CN/LC_MESSAGES/getting_started/quick_start/online/qwen3-0.6b.inc.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 29-44,46-47
+tests/ut/platform/test_platform.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1811-1977
+release_notes/fragments/18733.yaml
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-8
+tests/ut/model_executor/warmup/test_jit_warmup_grammar_bitmask.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-87
+vllm_ascend/worker/v2/aclgraph_utils.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 136-146
+vllm_ascend/worker/v2/spec_decode/tree/speculator.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-141
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/metadata.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 200,257,280
+vllm_ascend/worker/v2/spec_decode/__init__.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 113-121
+vllm_ascend/ascend_forward_context.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 2,11-16,684,717-737
+vllm_ascend/ops/fused_moe/shared_experts.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 813-824
+tests/ut/attention/test_dsa_v41_flashmla.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 337,483
+.github/workflows/scripts/ci_gate_status.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 164,219,374
+tests/ut/models/test_glm54_eplb.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-132
+vllm_ascend/quantization/methods/wna16/w4a16_mxfp4.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 17,22,25-26,32,34,36,54-157,159,163,209-216,232-234
+tests/ut/distributed/ascend_store/test_reuse_snapshot_blocks.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 254-302
+vllm_ascend/models/deepseek_v41/decoder_replay_state.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 24-28,280-281
+vllm_ascend/models/glm54/attention.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 14-19,28-34,49,52-58,63-64,78,113,197-204,210-216,221-225,261-263,270,272-273,277-278,282,305-310,312-328,333-353,355-373,571-584,593-596,598-612,615-626
+tests/ut/distributed/ascend_store/test_cross_layer_reads.py
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 1-495
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/short_request_first.po
+  s_2a7c2c1c0b2785::t_1fa418f1bd076a 337-345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "20dca6173635833d4cfd1c6642deda9fceb315cd",
+  "prompts": {},
+  "sessions": {
+    "s_2a7c2c1c0b2785": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4db-469a-7042-a25f-d965aa65c0fe",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuomaster <1967838808@qq.com>"
+    }
+  }
+}
